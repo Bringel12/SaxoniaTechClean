@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SaxoniaTechClean.ChatPage"
+    BackgroundColor="#12121C"
+    Title="Suporte">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- HEADER -->
+        <StackLayout
+            BackgroundColor="#1A1A2E"
+            Padding="20,40,20,20">
+
+            <Label
+                Text="💬 Suporte Online"
+                FontSize="24"
+                FontAttributes="Bold"
+                TextColor="#00E5FF"/>
+
+            <Label
+                Text="SAXONIA TECH"
+                FontSize="14"
+                TextColor="Gray"/>
+        </StackLayout>
+
+        <!-- MENSAGENS -->
+        <ScrollView Grid.Row="1">
+
+            <VerticalStackLayout
+                Padding="20"
+                Spacing="15">
+
+                <Frame
+                    BackgroundColor="#00E5FF"
+                    CornerRadius="15"
+                    Padding="15"
+                    HorizontalOptions="Start">
+
+                    <Label
+                        Text="Olá 👋 Como podemos ajudar?"
+                        TextColor="Black"/>
+                </Frame>
+
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+        <!-- INPUT -->
+        <Grid Grid.Row="2"
+              Padding="15"
+              ColumnDefinitions="*,Auto">
+
+            <Entry
+                x:Name="MessageEntry"
+                Placeholder="Digite sua mensagem..."
+                BackgroundColor="#1A1A2E"
+                TextColor="White"
+                PlaceholderColor="Gray"/>
+
+            <Button
+                Grid.Column="1"
+                Text="Enviar"
+                BackgroundColor="#00E5FF"
+                TextColor="Black"
+                CornerRadius="15"
+                Clicked="OnSendClicked"/>
+        </Grid>
+
+    </Grid>
+
+</ContentPage>
